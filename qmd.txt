@@ -1,0 +1,7 @@
+python -m venv venv(foldername)
+
+ venv\Scripts\activate
+
+pip install -r requirements.txt
+
+streamlit run multiEardisease.py
